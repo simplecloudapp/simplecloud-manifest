@@ -2940,14 +2940,14 @@
     "downloadLinks": [
       {
         "version": "26.3",
-        "link": "https://files.mcjars.app/aspaper/26.3/17475/server.jar",
+        "link": "https://files.mcjars.app/aspaper/26.3/17487/server.jar",
         "isSnapshot": false,
         "javaMinimum": 25,
         "supportStatus": "SUPPORTED",
-        "buildUuid": "6eab6447-3bf1-4b5c-b1b5-a3700a82e097",
-        "buildName": "#17475",
-        "downloadSize": 62868402,
-        "publishedAt": "2026-11-04T11:54:01.712Z"
+        "buildUuid": "34ffcc44-64e3-4a02-8ca4-1eb9d83457cb",
+        "buildName": "#17487",
+        "downloadSize": 62858568,
+        "publishedAt": "2026-11-29T15:51:00.133Z"
       },
       {
         "version": "26.2",
@@ -4097,8 +4097,20 @@
     "isBinary": false,
     "iconUrl": "https://raw.githubusercontent.com/simplecloudapp/simplecloud-manifest/refs/heads/main/assets/software/fabric.png",
     "latestVersion": "26.3",
-    "latestSnapshot": "26.4-pre-2",
+    "latestSnapshot": "26.4-pre-3",
     "downloadLinks": [
+      {
+        "version": "26.4-pre-3",
+        "link": "https://versions.mcjars.app/download/fabric/26.4-pre-3/0.20.1/1.1.2.jar",
+        "isSnapshot": true,
+        "javaMinimum": 25,
+        "supportStatus": "SUPPORTED",
+        "buildUuid": "36733192-e86e-4076-a5b7-7f2512625ce9",
+        "buildName": "0.20.1",
+        "projectVersion": "0.20.1",
+        "downloadSize": 181844,
+        "publishedAt": "2026-12-01T13:01:32Z"
+      },
       {
         "version": "26.4-pre-2",
         "link": "https://versions.mcjars.app/download/fabric/26.4-pre-2/0.20.1/1.1.2.jar",
@@ -4772,8 +4784,20 @@
     "isBinary": false,
     "iconUrl": "https://raw.githubusercontent.com/simplecloudapp/simplecloud-manifest/refs/heads/main/assets/software/vanilla.png",
     "latestVersion": "26.3",
-    "latestSnapshot": "26.4-pre-2",
+    "latestSnapshot": "26.4-pre-3",
     "downloadLinks": [
+      {
+        "version": "26.4-pre-3",
+        "link": "https://piston-data.mojang.com/v1/objects/c19f7697bf750d90313bac9abf9cfd3a7f2bf4b1/server.jar",
+        "isSnapshot": true,
+        "javaMinimum": 25,
+        "supportStatus": "SUPPORTED",
+        "buildUuid": "915dc836-2594-4b19-b662-27b73e16ef05",
+        "buildName": "#1",
+        "downloadSize": 64186300,
+        "publishedAt": "2026-12-01T13:01:32Z",
+        "experimental": true
+      },
       {
         "version": "26.4-pre-2",
         "link": "https://piston-data.mojang.com/v1/objects/63feac922579f0c3e0081bf1c41613de8feb5db9/server.jar",
@@ -6665,15 +6689,15 @@
     "downloadLinks": [
       {
         "version": "26.3",
-        "link": "https://files.mcjars.app/neoforge/26.3/26.3.0.118/1/server.jar.zip",
+        "link": "https://files.mcjars.app/neoforge/26.3/26.3.0.119/1/server.jar.zip",
         "isSnapshot": false,
         "javaMinimum": 25,
         "supportStatus": "SUPPORTED",
-        "buildUuid": "4e5cb9af-e38c-4afa-8924-287b11ffc4e1",
-        "buildName": "26.3.0.118",
-        "projectVersion": "26.3.0.118",
-        "downloadSize": 73538662,
-        "publishedAt": "2026-11-24T23:55:40.585Z"
+        "buildUuid": "2374cdc5-dd81-4b30-bc43-7fe6a6939691",
+        "buildName": "26.3.0.119",
+        "projectVersion": "26.3.0.119",
+        "downloadSize": 73538970,
+        "publishedAt": "2026-12-02T03:12:57.096Z"
       },
       {
         "version": "26.2",
