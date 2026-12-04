@@ -4097,8 +4097,20 @@
     "isBinary": false,
     "iconUrl": "https://raw.githubusercontent.com/simplecloudapp/simplecloud-manifest/refs/heads/main/assets/software/fabric.png",
     "latestVersion": "26.3",
-    "latestSnapshot": "26.4-pre-3",
+    "latestSnapshot": "26.4-rc-1",
     "downloadLinks": [
+      {
+        "version": "26.4-rc-1",
+        "link": "https://versions.mcjars.app/download/fabric/26.4-rc-1/0.20.1/1.1.2.jar",
+        "isSnapshot": true,
+        "javaMinimum": 25,
+        "supportStatus": "SUPPORTED",
+        "buildUuid": "c64fdf8f-20cf-421b-af38-a0a9710401c7",
+        "buildName": "0.20.1",
+        "projectVersion": "0.20.1",
+        "downloadSize": 181843,
+        "publishedAt": "2026-12-03T12:29:10Z"
+      },
       {
         "version": "26.4-pre-3",
         "link": "https://versions.mcjars.app/download/fabric/26.4-pre-3/0.20.1/1.1.2.jar",
@@ -4170,18 +4182,6 @@
         "projectVersion": "0.20.1",
         "downloadSize": 181849,
         "publishedAt": "2026-11-10T14:20:05Z"
-      },
-      {
-        "version": "26.4-snapshot-7",
-        "link": "https://versions.mcjars.app/download/fabric/26.4-snapshot-7/0.20.1/1.1.2.jar",
-        "isSnapshot": true,
-        "javaMinimum": 25,
-        "supportStatus": "SUPPORTED",
-        "buildUuid": "1a5b459c-28e4-4d10-9fb6-a3a44ce17863",
-        "buildName": "0.20.1",
-        "projectVersion": "0.20.1",
-        "downloadSize": 181849,
-        "publishedAt": "2026-11-03T13:08:56Z"
       },
       {
         "version": "26.3",
@@ -4784,8 +4784,20 @@
     "isBinary": false,
     "iconUrl": "https://raw.githubusercontent.com/simplecloudapp/simplecloud-manifest/refs/heads/main/assets/software/vanilla.png",
     "latestVersion": "26.3",
-    "latestSnapshot": "26.4-pre-3",
+    "latestSnapshot": "26.4-rc-1",
     "downloadLinks": [
+      {
+        "version": "26.4-rc-1",
+        "link": "https://piston-data.mojang.com/v1/objects/5beed0a6d37bae91cc6553a71298a7c3db0af5e8/server.jar",
+        "isSnapshot": true,
+        "javaMinimum": 25,
+        "supportStatus": "SUPPORTED",
+        "buildUuid": "e8a1ee92-d1e5-413a-a66c-d68634851924",
+        "buildName": "#1",
+        "downloadSize": 64186483,
+        "publishedAt": "2026-12-03T12:29:10Z",
+        "experimental": true
+      },
       {
         "version": "26.4-pre-3",
         "link": "https://piston-data.mojang.com/v1/objects/c19f7697bf750d90313bac9abf9cfd3a7f2bf4b1/server.jar",
@@ -4856,18 +4868,6 @@
         "buildName": "#1",
         "downloadSize": 63590880,
         "publishedAt": "2026-11-10T14:20:05Z",
-        "experimental": true
-      },
-      {
-        "version": "26.4-snapshot-7",
-        "link": "https://piston-data.mojang.com/v1/objects/0870c02432ef2391ba7c586c3e113e98406aea20/server.jar",
-        "isSnapshot": true,
-        "javaMinimum": 25,
-        "supportStatus": "SUPPORTED",
-        "buildUuid": "6b517929-b23f-4694-bbb2-dc78f40a74e2",
-        "buildName": "#1",
-        "downloadSize": 63476160,
-        "publishedAt": "2026-11-03T13:08:56Z",
         "experimental": true
       },
       {
@@ -5861,17 +5861,6 @@
         "publishedAt": "2012-12-27T22:00:00Z"
       },
       {
-        "version": "1.4.6",
-        "link": "https://launcher.mojang.com/v1/objects/a0aeb5709af5f2c3058c1cf0dc6b110a7a61278c/server.jar",
-        "isSnapshot": false,
-        "javaMinimum": 8,
-        "supportStatus": "UNSUPPORTED",
-        "buildUuid": "de331650-6f26-4803-9bb2-ca938bb686e9",
-        "buildName": "#1",
-        "downloadSize": 2061647,
-        "publishedAt": "2012-12-19T22:00:00Z"
-      },
-      {
         "version": "1.4.5",
         "link": "https://launcher.mojang.com/v1/objects/c12fd88a8233d2c517dbc8196ba2ae855f4d36ea/server.jar",
         "isSnapshot": false,
@@ -5880,6 +5869,17 @@
         "buildUuid": "39f1bd8b-4c09-430f-b5ae-604c8c91a920",
         "buildName": "#1",
         "downloadSize": 2047972,
+        "publishedAt": "2012-12-19T22:00:00Z"
+      },
+      {
+        "version": "1.4.6",
+        "link": "https://launcher.mojang.com/v1/objects/a0aeb5709af5f2c3058c1cf0dc6b110a7a61278c/server.jar",
+        "isSnapshot": false,
+        "javaMinimum": 8,
+        "supportStatus": "UNSUPPORTED",
+        "buildUuid": "de331650-6f26-4803-9bb2-ca938bb686e9",
+        "buildName": "#1",
+        "downloadSize": 2061647,
         "publishedAt": "2012-12-19T22:00:00Z"
       },
       {
@@ -6089,19 +6089,6 @@
         "projectVersion": "0.31.0-beta.6",
         "downloadSize": 63590880,
         "publishedAt": "2026-11-10T14:20:05Z",
-        "experimental": true
-      },
-      {
-        "version": "26.4-snapshot-7",
-        "link": "https://piston-data.mojang.com/v1/objects/0870c02432ef2391ba7c586c3e113e98406aea20/server.jar",
-        "isSnapshot": true,
-        "javaMinimum": 25,
-        "supportStatus": "SUPPORTED",
-        "buildUuid": "57264701-44fc-46f2-b63c-103b1ba0608b",
-        "buildName": "0.31.0-beta.6",
-        "projectVersion": "0.31.0-beta.6",
-        "downloadSize": 63476160,
-        "publishedAt": "2026-11-03T13:08:56Z",
         "experimental": true
       },
       {
