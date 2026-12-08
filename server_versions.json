@@ -10,14 +10,14 @@
     "downloadLinks": [
       {
         "version": "4.3.2-SNAPSHOT",
-        "link": "https://fill-data.papermc.io/v1/objects/59c2e8941d008ab43e3974a02fd7f0ec69cb0d5fd1953ce3934faaecce84b7e1/velocity-4.3.2-SNAPSHOT-53.jar",
+        "link": "https://fill-data.papermc.io/v1/objects/d6d54f838b19066b5093e001cd35f278041487e8e9a637f71cc518df0f28bd94/velocity-4.3.2-SNAPSHOT-54.jar",
         "channel": "BETA",
         "javaMinimum": 25,
         "supportStatus": "SUPPORTED",
-        "buildNumber": 53,
-        "downloadSize": 42438867,
-        "sha256": "59c2e8941d008ab43e3974a02fd7f0ec69cb0d5fd1953ce3934faaecce84b7e1",
-        "publishedAt": "2026-11-29T14:37:56.848Z"
+        "buildNumber": 54,
+        "downloadSize": 42461900,
+        "sha256": "d6d54f838b19066b5093e001cd35f278041487e8e9a637f71cc518df0f28bd94",
+        "publishedAt": "2026-12-07T22:15:59.574Z"
       },
       {
         "version": "4.3.1",
@@ -664,11 +664,11 @@
     "isPaperclip": true,
     "isBinary": false,
     "iconUrl": "https://raw.githubusercontent.com/simplecloudapp/simplecloud-manifest/refs/heads/main/assets/software/paper.svg",
-    "latestVersion": "26.4-rc-1",
+    "latestVersion": "26.4-rc-2",
     "downloadLinks": [
       {
-        "version": "26.4-rc-1",
-        "link": "https://fill-data.papermc.io/v1/objects/722352e5d9c1cec83ea70c708a6633af8d16d9e15425dd891f52479c1f6e6c3f/paper-26.4-rc-1-32.jar",
+        "version": "26.4-rc-2",
+        "link": "https://fill-data.papermc.io/v1/objects/d6a8c8f2a9856da689ff3a702c280591cc33384fef41c246f0850153ee8f214a/paper-26.4-rc-2-48.jar",
         "channel": "ALPHA",
         "javaMinimum": 25,
         "javaRecommendedFlags": [
@@ -690,10 +690,39 @@
           "-XX:SurvivorRatio=32"
         ],
         "supportStatus": "SUPPORTED",
-        "buildNumber": 32,
-        "downloadSize": 55497093,
-        "sha256": "722352e5d9c1cec83ea70c708a6633af8d16d9e15425dd891f52479c1f6e6c3f",
-        "publishedAt": "2026-12-06T19:36:12Z"
+        "buildNumber": 48,
+        "downloadSize": 55526585,
+        "sha256": "d6a8c8f2a9856da689ff3a702c280591cc33384fef41c246f0850153ee8f214a",
+        "publishedAt": "2026-12-07T18:42:06Z"
+      },
+      {
+        "version": "26.4-rc-1",
+        "link": "https://fill-data.papermc.io/v1/objects/12a45858948304bf848a2e03daffd46782bf92f83abf170c651a3c4bb2592639/paper-26.4-rc-1-45.jar",
+        "channel": "ALPHA",
+        "javaMinimum": 25,
+        "javaRecommendedFlags": [
+          "-XX:+UseCompactObjectHeaders",
+          "-XX:+AlwaysPreTouch",
+          "-XX:+DisableExplicitGC",
+          "-XX:+PerfDisableSharedMem",
+          "-XX:+UnlockExperimentalVMOptions",
+          "-XX:+UseG1GC",
+          "-XX:G1HeapRegionSize=8M",
+          "-XX:G1MaxNewSizePercent=40",
+          "-XX:G1MixedGCCountTarget=4",
+          "-XX:G1MixedGCLiveThresholdPercent=90",
+          "-XX:G1NewSizePercent=30",
+          "-XX:G1RSetUpdatingPauseTimePercent=5",
+          "-XX:G1ReservePercent=20",
+          "-XX:InitiatingHeapOccupancyPercent=15",
+          "-XX:MaxTenuringThreshold=1",
+          "-XX:SurvivorRatio=32"
+        ],
+        "supportStatus": "SUPPORTED",
+        "buildNumber": 45,
+        "downloadSize": 55526245,
+        "sha256": "12a45858948304bf848a2e03daffd46782bf92f83abf170c651a3c4bb2592639",
+        "publishedAt": "2026-12-07T13:51:21Z"
       },
       {
         "version": "26.3",
@@ -3169,14 +3198,14 @@
     "downloadLinks": [
       {
         "version": "26.3",
-        "link": "https://api.purpurmc.org/v2/purpur/26.3/2661/download",
+        "link": "https://api.purpurmc.org/v2/purpur/26.3/2662/download",
         "isSnapshot": false,
         "javaMinimum": 25,
         "supportStatus": "SUPPORTED",
-        "buildUuid": "2d2690db-1c14-4f30-9bcb-7a1a2626079d",
-        "buildName": "#2661",
-        "downloadSize": 58186754,
-        "publishedAt": "2026-11-28T02:59:00.329Z"
+        "buildUuid": "b7927095-c030-4642-a5e2-70f4957efe3c",
+        "buildName": "#2662",
+        "downloadSize": 58202754,
+        "publishedAt": "2026-12-07T20:36:52.639Z"
       },
       {
         "version": "26.2",
@@ -4126,8 +4155,20 @@
     "isBinary": false,
     "iconUrl": "https://raw.githubusercontent.com/simplecloudapp/simplecloud-manifest/refs/heads/main/assets/software/fabric.png",
     "latestVersion": "26.3",
-    "latestSnapshot": "26.4-rc-1",
+    "latestSnapshot": "26.4-rc-2",
     "downloadLinks": [
+      {
+        "version": "26.4-rc-2",
+        "link": "https://versions.mcjars.app/download/fabric/26.4-rc-2/0.20.1/1.1.2.jar",
+        "isSnapshot": true,
+        "javaMinimum": 25,
+        "supportStatus": "SUPPORTED",
+        "buildUuid": "0dc5419f-77d1-4ecd-8f6e-dd062a8b9b51",
+        "buildName": "0.20.1",
+        "projectVersion": "0.20.1",
+        "downloadSize": 181843,
+        "publishedAt": "2026-12-07T15:21:27Z"
+      },
       {
         "version": "26.4-rc-1",
         "link": "https://versions.mcjars.app/download/fabric/26.4-rc-1/0.20.1/1.1.2.jar",
@@ -4813,8 +4854,20 @@
     "isBinary": false,
     "iconUrl": "https://raw.githubusercontent.com/simplecloudapp/simplecloud-manifest/refs/heads/main/assets/software/vanilla.png",
     "latestVersion": "26.3",
-    "latestSnapshot": "26.4-rc-1",
+    "latestSnapshot": "26.4-rc-2",
     "downloadLinks": [
+      {
+        "version": "26.4-rc-2",
+        "link": "https://piston-data.mojang.com/v1/objects/da315bf704ae877f94da7f535e7ce13fdc88fe05/server.jar",
+        "isSnapshot": true,
+        "javaMinimum": 25,
+        "supportStatus": "SUPPORTED",
+        "buildUuid": "2e7645cf-032d-4502-85ea-fd87cf8e0289",
+        "buildName": "#1",
+        "downloadSize": 64186392,
+        "publishedAt": "2026-12-07T15:21:27Z",
+        "experimental": true
+      },
       {
         "version": "26.4-rc-1",
         "link": "https://piston-data.mojang.com/v1/objects/5beed0a6d37bae91cc6553a71298a7c3db0af5e8/server.jar",
@@ -5890,17 +5943,6 @@
         "publishedAt": "2012-12-27T22:00:00Z"
       },
       {
-        "version": "1.4.5",
-        "link": "https://launcher.mojang.com/v1/objects/c12fd88a8233d2c517dbc8196ba2ae855f4d36ea/server.jar",
-        "isSnapshot": false,
-        "javaMinimum": 8,
-        "supportStatus": "UNSUPPORTED",
-        "buildUuid": "39f1bd8b-4c09-430f-b5ae-604c8c91a920",
-        "buildName": "#1",
-        "downloadSize": 2047972,
-        "publishedAt": "2012-12-19T22:00:00Z"
-      },
-      {
         "version": "1.4.6",
         "link": "https://launcher.mojang.com/v1/objects/a0aeb5709af5f2c3058c1cf0dc6b110a7a61278c/server.jar",
         "isSnapshot": false,
@@ -5909,6 +5951,17 @@
         "buildUuid": "de331650-6f26-4803-9bb2-ca938bb686e9",
         "buildName": "#1",
         "downloadSize": 2061647,
+        "publishedAt": "2012-12-19T22:00:00Z"
+      },
+      {
+        "version": "1.4.5",
+        "link": "https://launcher.mojang.com/v1/objects/c12fd88a8233d2c517dbc8196ba2ae855f4d36ea/server.jar",
+        "isSnapshot": false,
+        "javaMinimum": 8,
+        "supportStatus": "UNSUPPORTED",
+        "buildUuid": "39f1bd8b-4c09-430f-b5ae-604c8c91a920",
+        "buildName": "#1",
+        "downloadSize": 2047972,
         "publishedAt": "2012-12-19T22:00:00Z"
       },
       {
@@ -5999,9 +6052,9 @@
         "channel": "NIGHTLY",
         "isSnapshot": true,
         "buildName": "pumpkin-ARM64-macOS",
-        "downloadSize": 112068944,
-        "sha256": "1291ca0792d7c1f4a5bff8ad1aa7dc3198f17c78a006e3e27af185f30f8c1d17",
-        "publishedAt": "2026-12-05T08:59:37Z",
+        "downloadSize": 112433744,
+        "sha256": "f5d5f6ebb46e7142594288487a875d2df52ab7bea78cdac019e6a4e8e2c7035f",
+        "publishedAt": "2026-12-07T07:31:21Z",
         "experimental": true
       },
       {
@@ -6012,9 +6065,9 @@
         "channel": "NIGHTLY",
         "isSnapshot": true,
         "buildName": "pumpkin-X64-Linux",
-        "downloadSize": 141870456,
-        "sha256": "a47458b6017daaca8dac1a779382c948f12c0d9242e4d0e4a1fbcaeae4b8f4a6",
-        "publishedAt": "2026-12-05T08:59:38Z",
+        "downloadSize": 142138648,
+        "sha256": "064af2b9fa82f81c0abb363a6d92639650a2ebc65bf4feeaecb07f27b56eebe8",
+        "publishedAt": "2026-12-07T07:31:21Z",
         "experimental": true
       },
       {
@@ -6025,9 +6078,9 @@
         "channel": "NIGHTLY",
         "isSnapshot": true,
         "buildName": "pumpkin-ARM64-Linux",
-        "downloadSize": 137406784,
-        "sha256": "a0a27d147660ad438dee648c2aee96f829b687c7e838d8a39adadc33bf79113f",
-        "publishedAt": "2026-12-05T08:59:38Z",
+        "downloadSize": 137642680,
+        "sha256": "d45e1962e15e03325e7d477a21d339a7e369e3827fe4913ee230dfcaa7bff452",
+        "publishedAt": "2026-12-07T07:31:21Z",
         "experimental": true
       },
       {
@@ -6038,9 +6091,9 @@
         "channel": "NIGHTLY",
         "isSnapshot": true,
         "buildName": "pumpkin-X64-Windows.exe",
-        "downloadSize": 125570048,
-        "sha256": "2a6bd07d07c0b6e862c98d73a0613685bc6ef8cc1a8ffa75fc67c8a3cf2e494d",
-        "publishedAt": "2026-12-05T08:59:40Z",
+        "downloadSize": 125824512,
+        "sha256": "69d3429e94886fec47679468b539849e0a536fde1e3f19d6f26ab012ef1a4169",
+        "publishedAt": "2026-12-07T07:31:20Z",
         "experimental": true
       },
       {
@@ -6051,9 +6104,9 @@
         "channel": "NIGHTLY",
         "isSnapshot": true,
         "buildName": "pumpkin-ARM64-Windows.exe",
-        "downloadSize": 107392000,
-        "sha256": "87d654038f90e49c48f1afa189ef7018dbf538f9a816b55a61d5f75c6ec3dd40",
-        "publishedAt": "2026-12-05T08:59:37Z",
+        "downloadSize": 107699712,
+        "sha256": "731527883d0720c121a7e688e305ab697f0cc9420b2f13149a00ad38e59c114d",
+        "publishedAt": "2026-12-07T07:31:19Z",
         "experimental": true
       }
     ]
