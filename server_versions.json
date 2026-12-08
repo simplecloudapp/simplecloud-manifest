@@ -664,11 +664,11 @@
     "isPaperclip": true,
     "isBinary": false,
     "iconUrl": "https://raw.githubusercontent.com/simplecloudapp/simplecloud-manifest/refs/heads/main/assets/software/paper.svg",
-    "latestVersion": "26.4-rc-2",
+    "latestVersion": "26.4",
     "downloadLinks": [
       {
-        "version": "26.4-rc-2",
-        "link": "https://fill-data.papermc.io/v1/objects/d6a8c8f2a9856da689ff3a702c280591cc33384fef41c246f0850153ee8f214a/paper-26.4-rc-2-48.jar",
+        "version": "26.4",
+        "link": "https://fill-data.papermc.io/v1/objects/c877126718929c3b9c8246e3ffefd8abbccd1187caf1b70165c7f98f49e64ab4/paper-26.4-50.jar",
         "channel": "ALPHA",
         "javaMinimum": 25,
         "javaRecommendedFlags": [
@@ -690,10 +690,40 @@
           "-XX:SurvivorRatio=32"
         ],
         "supportStatus": "SUPPORTED",
-        "buildNumber": 48,
-        "downloadSize": 55526585,
-        "sha256": "d6a8c8f2a9856da689ff3a702c280591cc33384fef41c246f0850153ee8f214a",
-        "publishedAt": "2026-12-07T18:42:06Z"
+        "buildNumber": 50,
+        "downloadSize": 55525916,
+        "sha256": "c877126718929c3b9c8246e3ffefd8abbccd1187caf1b70165c7f98f49e64ab4",
+        "publishedAt": "2026-12-08T16:08:59Z"
+      },
+      {
+        "version": "26.4-rc-2",
+        "link": "https://fill-data.papermc.io/v1/objects/e5f8718b6c3e9aa073fa8a10d77900a99943f6bc44835b111ee9ac282dee6593/paper-26.4-rc-2-49.jar",
+        "channel": "ALPHA",
+        "javaMinimum": 25,
+        "javaRecommendedFlags": [
+          "-XX:+UseCompactObjectHeaders",
+          "-XX:+AlwaysPreTouch",
+          "-XX:+DisableExplicitGC",
+          "-XX:+PerfDisableSharedMem",
+          "-XX:+UnlockExperimentalVMOptions",
+          "-XX:+UseG1GC",
+          "-XX:G1HeapRegionSize=8M",
+          "-XX:G1MaxNewSizePercent=40",
+          "-XX:G1MixedGCCountTarget=4",
+          "-XX:G1MixedGCLiveThresholdPercent=90",
+          "-XX:G1NewSizePercent=30",
+          "-XX:G1RSetUpdatingPauseTimePercent=5",
+          "-XX:G1ReservePercent=20",
+          "-XX:InitiatingHeapOccupancyPercent=15",
+          "-XX:MaxTenuringThreshold=1",
+          "-XX:SurvivorRatio=32"
+        ],
+        "supportStatus": "UNSUPPORTED",
+        "supportEnd": "2026-12-08",
+        "buildNumber": 49,
+        "downloadSize": 55526329,
+        "sha256": "e5f8718b6c3e9aa073fa8a10d77900a99943f6bc44835b111ee9ac282dee6593",
+        "publishedAt": "2026-12-08T16:03:08Z"
       },
       {
         "version": "26.4-rc-1",
@@ -718,7 +748,8 @@
           "-XX:MaxTenuringThreshold=1",
           "-XX:SurvivorRatio=32"
         ],
-        "supportStatus": "SUPPORTED",
+        "supportStatus": "UNSUPPORTED",
+        "supportEnd": "2026-12-08",
         "buildNumber": 45,
         "downloadSize": 55526245,
         "sha256": "12a45858948304bf848a2e03daffd46782bf92f83abf170c651a3c4bb2592639",
@@ -4154,9 +4185,21 @@
     "isPaperclip": false,
     "isBinary": false,
     "iconUrl": "https://raw.githubusercontent.com/simplecloudapp/simplecloud-manifest/refs/heads/main/assets/software/fabric.png",
-    "latestVersion": "26.3",
+    "latestVersion": "26.4",
     "latestSnapshot": "26.4-rc-2",
     "downloadLinks": [
+      {
+        "version": "26.4",
+        "link": "https://versions.mcjars.app/download/fabric/26.4/0.14.11/1.1.2.jar",
+        "isSnapshot": false,
+        "javaMinimum": 25,
+        "supportStatus": "SUPPORTED",
+        "buildUuid": "a2f3bbda-3f86-4e8a-af63-b2243cbcfa12",
+        "buildName": "0.14.11",
+        "projectVersion": "0.14.11",
+        "downloadSize": 181839,
+        "publishedAt": "2026-12-08T09:55:40Z"
+      },
       {
         "version": "26.4-rc-2",
         "link": "https://versions.mcjars.app/download/fabric/26.4-rc-2/0.20.1/1.1.2.jar",
