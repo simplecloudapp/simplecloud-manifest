@@ -696,7 +696,7 @@
     "downloadLinks": [
       {
         "version": "26.4",
-        "link": "https://fill-data.papermc.io/v1/objects/ad51e20a08f65ba808db3a7d22e39c780a6e26c948232262a23ffcd7715e7215/paper-26.4-67.jar",
+        "link": "https://fill-data.papermc.io/v1/objects/28ba4b3342c4fe2396e8798ace8a924e61798cef0efbf4547244ba3d5a65864b/paper-26.4-70.jar",
         "channel": "ALPHA",
         "javaMinimum": 25,
         "javaRecommendedFlags": [
@@ -718,10 +718,10 @@
           "-XX:SurvivorRatio=32"
         ],
         "supportStatus": "SUPPORTED",
-        "buildNumber": 67,
-        "downloadSize": 55685719,
-        "sha256": "ad51e20a08f65ba808db3a7d22e39c780a6e26c948232262a23ffcd7715e7215",
-        "publishedAt": "2026-12-13T15:34:53Z"
+        "buildNumber": 70,
+        "downloadSize": 55686036,
+        "sha256": "28ba4b3342c4fe2396e8798ace8a924e61798cef0efbf4547244ba3d5a65864b",
+        "publishedAt": "2026-12-14T20:36:27Z"
       },
       {
         "version": "26.4-rc-2",
@@ -4226,8 +4226,20 @@
     "isBinary": false,
     "iconUrl": "https://raw.githubusercontent.com/simplecloudapp/simplecloud-manifest/refs/heads/main/assets/software/fabric.png",
     "latestVersion": "26.4",
-    "latestSnapshot": "26.4.1-rc-1",
+    "latestSnapshot": "26.4.1-rc-2",
     "downloadLinks": [
+      {
+        "version": "26.4.1-rc-2",
+        "link": "https://versions.mcjars.app/download/fabric/26.4.1-rc-2/0.20.1/1.1.2.jar",
+        "isSnapshot": true,
+        "javaMinimum": 25,
+        "supportStatus": "SUPPORTED",
+        "buildUuid": "30e79003-b5a5-45cf-b270-e25f4accc742",
+        "buildName": "0.20.1",
+        "projectVersion": "0.20.1",
+        "downloadSize": 181845,
+        "publishedAt": "2026-12-14T14:09:59Z"
+      },
       {
         "version": "26.4.1-rc-1",
         "link": "https://versions.mcjars.app/download/fabric/26.4.1-rc-1/0.20.1/1.1.2.jar",
@@ -4937,8 +4949,20 @@
     "isBinary": false,
     "iconUrl": "https://raw.githubusercontent.com/simplecloudapp/simplecloud-manifest/refs/heads/main/assets/software/vanilla.png",
     "latestVersion": "26.4",
-    "latestSnapshot": "26.4.1-rc-1",
+    "latestSnapshot": "26.4.1-rc-2",
     "downloadLinks": [
+      {
+        "version": "26.4.1-rc-2",
+        "link": "https://piston-data.mojang.com/v1/objects/72db0082fc470512032e6e8da67d56a2b3fee517/server.jar",
+        "isSnapshot": true,
+        "javaMinimum": 25,
+        "supportStatus": "SUPPORTED",
+        "buildUuid": "15f83f39-c5e5-44d8-aef5-d3a15aff333d",
+        "buildName": "#1",
+        "downloadSize": 64187207,
+        "publishedAt": "2026-12-14T14:09:59Z",
+        "experimental": true
+      },
       {
         "version": "26.4.1-rc-1",
         "link": "https://piston-data.mojang.com/v1/objects/3421d558ac681505722d22bead7ce1d317265e54/server.jar",
@@ -6839,15 +6863,15 @@
     "downloadLinks": [
       {
         "version": "26.4",
-        "link": "https://files.mcjars.app/neoforge/26.4/26.4.0.31-beta/1/server.jar.zip",
+        "link": "https://files.mcjars.app/neoforge/26.4/26.4.0.33-beta/1/server.jar.zip",
         "isSnapshot": false,
         "javaMinimum": 25,
         "supportStatus": "SUPPORTED",
-        "buildUuid": "c60f8027-315e-4a7a-98c6-e9d37131211e",
-        "buildName": "26.4.0.31-beta",
-        "projectVersion": "26.4.0.31-beta",
-        "downloadSize": 74544042,
-        "publishedAt": "2026-12-13T20:03:31.889Z",
+        "buildUuid": "b62f0746-f3df-4087-96de-736db32d06ab",
+        "buildName": "26.4.0.33-beta",
+        "projectVersion": "26.4.0.33-beta",
+        "downloadSize": 74540219,
+        "publishedAt": "2026-12-14T21:55:45.181Z",
         "experimental": true
       },
       {
