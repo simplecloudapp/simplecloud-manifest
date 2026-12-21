@@ -718,7 +718,7 @@
     "downloadLinks": [
       {
         "version": "26.4.1",
-        "link": "https://fill-data.papermc.io/v1/objects/3c4264b84f88bfe7d08fe83af10a83e6798c61a5f02ce4ce66989c68bfe94e61/paper-26.4.1-76.jar",
+        "link": "https://fill-data.papermc.io/v1/objects/4fb4350f1b0f19aab3b0f0467b7f0c2607b2d14f4b2920b8605eef35b2c28e20/paper-26.4.1-81.jar",
         "channel": "ALPHA",
         "javaMinimum": 25,
         "javaRecommendedFlags": [
@@ -740,10 +740,10 @@
           "-XX:SurvivorRatio=32"
         ],
         "supportStatus": "SUPPORTED",
-        "buildNumber": 76,
-        "downloadSize": 55690655,
-        "sha256": "3c4264b84f88bfe7d08fe83af10a83e6798c61a5f02ce4ce66989c68bfe94e61",
-        "publishedAt": "2026-12-19T21:21:47Z"
+        "buildNumber": 81,
+        "downloadSize": 55726712,
+        "sha256": "4fb4350f1b0f19aab3b0f0467b7f0c2607b2d14f4b2920b8605eef35b2c28e20",
+        "publishedAt": "2026-12-20T21:38:47Z"
       },
       {
         "version": "26.4",
@@ -2956,26 +2956,26 @@
     "downloadLinks": [
       {
         "version": "26.3",
-        "link": "https://files.mcjars.app/leaf/26.3/39/server.jar",
+        "link": "https://files.mcjars.app/leaf/26.3/40/server.jar",
         "isSnapshot": false,
         "javaMinimum": 25,
         "supportStatus": "SUPPORTED",
-        "buildUuid": "9b00e2ce-712d-4946-ab80-d2aef4121a40",
-        "buildName": "#39",
-        "downloadSize": 27144915,
-        "publishedAt": "2026-11-27T21:39:42.743Z",
+        "buildUuid": "a48dbb2f-4fff-4906-9c28-581300c12f03",
+        "buildName": "#40",
+        "downloadSize": 27145260,
+        "publishedAt": "2026-12-20T01:23:20.535Z",
         "experimental": true
       },
       {
         "version": "26.2",
-        "link": "https://files.mcjars.app/leaf/26.2/137/server.jar",
+        "link": "https://files.mcjars.app/leaf/26.2/138/server.jar",
         "isSnapshot": false,
         "javaMinimum": 25,
         "supportStatus": "SUPPORTED",
-        "buildUuid": "3eda1219-ccfc-4665-ab56-313239e4996e",
-        "buildName": "#137",
-        "downloadSize": 31563473,
-        "publishedAt": "2026-11-25T17:27:10.029Z",
+        "buildUuid": "e219401a-589a-44f9-9a2b-64bc7abb62ff",
+        "buildName": "#138",
+        "downloadSize": 31564130,
+        "publishedAt": "2026-12-20T01:23:09.936Z",
         "experimental": true
       },
       {
@@ -2992,14 +2992,14 @@
       },
       {
         "version": "1.21.11",
-        "link": "https://files.mcjars.app/leaf/1.21.11/185/server.jar",
+        "link": "https://files.mcjars.app/leaf/1.21.11/186/server.jar",
         "isSnapshot": false,
         "javaMinimum": 21,
         "supportStatus": "SUPPORTED",
-        "buildUuid": "69eba4a3-3516-4d8c-a204-5429a6d10a4b",
-        "buildName": "#185",
-        "downloadSize": 83957864,
-        "publishedAt": "2026-11-25T12:25:49.385Z"
+        "buildUuid": "5f884191-b58a-48eb-8db2-5281b2119ce4",
+        "buildName": "#186",
+        "downloadSize": 83960484,
+        "publishedAt": "2026-12-20T01:22:17.788Z"
       },
       {
         "version": "1.21.8",
@@ -6257,9 +6257,9 @@
         "channel": "NIGHTLY",
         "isSnapshot": true,
         "buildName": "pumpkin-ARM64-macOS",
-        "downloadSize": 190688944,
-        "sha256": "acf258fcd88fa8758c9a377976e2c6db369cfeb815f63a2fae03da5c80aa5141",
-        "publishedAt": "2026-12-19T03:58:44Z",
+        "downloadSize": 190800848,
+        "sha256": "de76823976914fde194d34fc07fc408306b36fd3b0d90ef827ea493c58f475ac",
+        "publishedAt": "2026-12-20T04:07:00Z",
         "experimental": true
       },
       {
@@ -6270,9 +6270,9 @@
         "channel": "NIGHTLY",
         "isSnapshot": true,
         "buildName": "pumpkin-X64-Linux",
-        "downloadSize": 235373984,
-        "sha256": "b8514d23d4f3cdd9d22c607bd4771a5c39fceb0a37ac9663a010f6d862f4adb1",
-        "publishedAt": "2026-12-19T03:58:45Z",
+        "downloadSize": 235423304,
+        "sha256": "fb2d893cfd5405e320aa22e317a6110f5d890047e32f89edbc3fb0068f03b5a3",
+        "publishedAt": "2026-12-20T04:07:01Z",
         "experimental": true
       },
       {
@@ -6283,9 +6283,9 @@
         "channel": "NIGHTLY",
         "isSnapshot": true,
         "buildName": "pumpkin-ARM64-Linux",
-        "downloadSize": 229780152,
-        "sha256": "68de235b6d6de812743de1757f7be0917c1b664c7edd860082f1ad7faf5da2bc",
-        "publishedAt": "2026-12-19T03:58:46Z",
+        "downloadSize": 229725568,
+        "sha256": "0544b5323f78fafad16a1d9fd1d6db3b84655b54f28c96606a162ea8c6a0bfac",
+        "publishedAt": "2026-12-20T04:07:03Z",
         "experimental": true
       },
       {
@@ -6296,9 +6296,9 @@
         "channel": "NIGHTLY",
         "isSnapshot": true,
         "buildName": "pumpkin-X64-Windows.exe",
-        "downloadSize": 173938688,
-        "sha256": "355c8e2ad45cd7e376935ce13d4c94f52f40336642c6967595180438f6efb362",
-        "publishedAt": "2026-12-19T03:58:43Z",
+        "downloadSize": 174389760,
+        "sha256": "bf0b56db9f28a2fb0f3f89900d8f7049940fe4ea0ce1bf4adb94508551278f55",
+        "publishedAt": "2026-12-20T04:06:59Z",
         "experimental": true
       },
       {
@@ -6309,9 +6309,9 @@
         "channel": "NIGHTLY",
         "isSnapshot": true,
         "buildName": "pumpkin-ARM64-Windows.exe",
-        "downloadSize": 153205248,
-        "sha256": "75c6137b9eff448daf548fd8ca44377546487a3781cf73d6a829ed138dd5e7a1",
-        "publishedAt": "2026-12-19T03:58:42Z",
+        "downloadSize": 153256960,
+        "sha256": "044a7fe0870a5134ced01492db3ae9cd2eead7e4bcc940af877ce32fd860fd96",
+        "publishedAt": "2026-12-20T04:06:58Z",
         "experimental": true
       }
     ]
@@ -6924,15 +6924,15 @@
     "downloadLinks": [
       {
         "version": "26.4.1",
-        "link": "https://files.mcjars.app/neoforge/26.4.1/26.4.1.3-beta/1/server.jar.zip",
+        "link": "https://files.mcjars.app/neoforge/26.4.1/26.4.1.4-beta/1/server.jar.zip",
         "isSnapshot": false,
         "javaMinimum": 25,
         "supportStatus": "SUPPORTED",
-        "buildUuid": "8d562e69-9e0b-4888-8069-0d85c6a5903f",
-        "buildName": "26.4.1.3-beta",
-        "projectVersion": "26.4.1.3-beta",
-        "downloadSize": 74544477,
-        "publishedAt": "2026-12-18T15:56:38.28Z",
+        "buildUuid": "92ed79e4-5c50-4aea-b300-74026cd23e58",
+        "buildName": "26.4.1.4-beta",
+        "projectVersion": "26.4.1.4-beta",
+        "downloadSize": 74549947,
+        "publishedAt": "2026-12-20T18:29:12.756Z",
         "experimental": true
       },
       {
