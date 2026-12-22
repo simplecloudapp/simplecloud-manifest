@@ -2992,14 +2992,14 @@
       },
       {
         "version": "1.21.11",
-        "link": "https://files.mcjars.app/leaf/1.21.11/186/server.jar",
+        "link": "https://files.mcjars.app/leaf/1.21.11/187/server.jar",
         "isSnapshot": false,
         "javaMinimum": 21,
         "supportStatus": "SUPPORTED",
-        "buildUuid": "5f884191-b58a-48eb-8db2-5281b2119ce4",
-        "buildName": "#186",
-        "downloadSize": 83960484,
-        "publishedAt": "2026-12-20T01:22:17.788Z"
+        "buildUuid": "7649d151-3190-4544-a745-65603d7ce113",
+        "buildName": "#187",
+        "downloadSize": 83961155,
+        "publishedAt": "2026-12-21T22:07:51.114Z"
       },
       {
         "version": "1.21.8",
