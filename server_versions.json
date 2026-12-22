@@ -7692,6 +7692,7 @@
     "name": "Calcite",
     "type": "SERVER",
     "description": "An experimental Minecraft server written from scratch in Calx, with native and WebAssembly plugins. Only development builds are published.",
+    "hidden": true,
     "isPaperclip": false,
     "isBinary": true,
     "iconUrl": "https://raw.githubusercontent.com/simplecloudapp/simplecloud-manifest/refs/heads/main/assets/software/calcite.png",
