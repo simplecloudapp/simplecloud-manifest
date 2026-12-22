@@ -1,0 +1,18 @@
+paths:
+  - path: "server.properties"
+    type: "PROPERTIES"
+    data:
+      server-ip: "0.0.0.0"
+      server-port: %port%
+      max-players: %max-players%
+      online-mode: false
+  - path: "calcite.properties"
+    type: "PROPERTIES"
+    data:
+      velocity-forwarding: true
+      velocity-secret: "%forwarding-secret%"
+      console-style: "vanilla"
+  - path: "eula.txt"
+    type: "PROPERTIES"
+    data:
+      eula: true
