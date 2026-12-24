@@ -718,8 +718,8 @@
     "downloadLinks": [
       {
         "version": "26.4.1",
-        "link": "https://fill-data.papermc.io/v1/objects/ae8dee266402b69e05b4487ad6ffc184353ff190856be009f80e39af1892143e/paper-26.4.1-83.jar",
-        "channel": "ALPHA",
+        "link": "https://fill-data.papermc.io/v1/objects/063a920abf3c9ee50c1e17dae69cf6b15716790c3bd7c033f799d0e52052c06c/paper-26.4.1-88.jar",
+        "channel": "BETA",
         "javaMinimum": 25,
         "javaRecommendedFlags": [
           "-XX:+UseCompactObjectHeaders",
@@ -740,10 +740,10 @@
           "-XX:SurvivorRatio=32"
         ],
         "supportStatus": "SUPPORTED",
-        "buildNumber": 83,
-        "downloadSize": 55726858,
-        "sha256": "ae8dee266402b69e05b4487ad6ffc184353ff190856be009f80e39af1892143e",
-        "publishedAt": "2026-12-22T13:22:05Z"
+        "buildNumber": 88,
+        "downloadSize": 55762293,
+        "sha256": "063a920abf3c9ee50c1e17dae69cf6b15716790c3bd7c033f799d0e52052c06c",
+        "publishedAt": "2026-12-23T17:45:45Z"
       },
       {
         "version": "26.4",
@@ -837,7 +837,7 @@
       },
       {
         "version": "26.3",
-        "link": "https://fill-data.papermc.io/v1/objects/7b1ede07ecd07adea3b6fa1f6438a4e05c9ad7884306f9f91529e702be66c425/paper-26.3-277.jar",
+        "link": "https://fill-data.papermc.io/v1/objects/4f241ca112ac83c862ef6ccb06fa9b6f89a2e65a3ca20d0d3e0ab90815683a80/paper-26.3-278.jar",
         "channel": "STABLE",
         "javaMinimum": 25,
         "javaRecommendedFlags": [
@@ -859,10 +859,10 @@
           "-XX:SurvivorRatio=32"
         ],
         "supportStatus": "SUPPORTED",
-        "buildNumber": 277,
-        "downloadSize": 55327850,
-        "sha256": "7b1ede07ecd07adea3b6fa1f6438a4e05c9ad7884306f9f91529e702be66c425",
-        "publishedAt": "2026-12-12T21:58:22Z"
+        "buildNumber": 278,
+        "downloadSize": 55330203,
+        "sha256": "4f241ca112ac83c862ef6ccb06fa9b6f89a2e65a3ca20d0d3e0ab90815683a80",
+        "publishedAt": "2026-12-23T17:38:36Z"
       },
       {
         "version": "26.3-rc-3",
@@ -2956,14 +2956,14 @@
     "downloadLinks": [
       {
         "version": "26.3",
-        "link": "https://files.mcjars.app/leaf/26.3/41/server.jar",
+        "link": "https://files.mcjars.app/leaf/26.3/44/server.jar",
         "isSnapshot": false,
         "javaMinimum": 25,
         "supportStatus": "SUPPORTED",
-        "buildUuid": "325ad609-a570-4ed9-938a-8aa72f0ee905",
-        "buildName": "#41",
-        "downloadSize": 27137337,
-        "publishedAt": "2026-12-22T05:10:16.003Z",
+        "buildUuid": "806398a1-36f5-4df9-92b2-ccced2588812",
+        "buildName": "#44",
+        "downloadSize": 27151299,
+        "publishedAt": "2026-12-23T07:43:03.434Z",
         "experimental": true
       },
       {
@@ -7699,41 +7699,41 @@
     "downloadLinks": [
       {
         "version": "26.4.1",
-        "link": "https://github.com/ellipog/calcite/releases/download/nightly-2026-12-22/calcite-macos-arm64.tar.gz",
+        "link": "https://github.com/ellipog/calcite/releases/download/nightly-2026-12-23/calcite-macos-arm64.tar.gz",
         "platform": "darwin",
         "architecture": "arm64",
         "channel": "NIGHTLY",
         "isSnapshot": false,
-        "buildName": "nightly-2026-12-22",
-        "downloadSize": 43222998,
-        "sha256": "388de0c860f1d2a82c77b434965e2ff1fee09d02ef9d31b8824f04179bf7b468",
-        "publishedAt": "2026-12-22T09:41:36Z",
+        "buildName": "nightly-2026-12-23",
+        "downloadSize": 41744085,
+        "sha256": "faebae2d44d2e9abadc419a8b8ac0ccdacc93414b58473d9631c1e7b39fa18f4",
+        "publishedAt": "2026-12-23T03:35:54Z",
         "experimental": true
       },
       {
         "version": "26.4.1",
-        "link": "https://github.com/ellipog/calcite/releases/download/nightly-2026-12-22/calcite-linux-x64.tar.gz",
+        "link": "https://github.com/ellipog/calcite/releases/download/nightly-2026-12-23/calcite-linux-x64.tar.gz",
         "platform": "linux",
         "architecture": "amd64",
         "channel": "NIGHTLY",
         "isSnapshot": false,
-        "buildName": "nightly-2026-12-22",
-        "downloadSize": 51933934,
-        "sha256": "4bcc0536e6dbf10dfe8ca0747a0d248c5242552f301080de42c3546bc002c90b",
-        "publishedAt": "2026-12-22T09:41:36Z",
+        "buildName": "nightly-2026-12-23",
+        "downloadSize": 51230332,
+        "sha256": "c3348541d80a47bec38993f1919efb04288adb5565da07bf27ea0a6ae7c9a664",
+        "publishedAt": "2026-12-23T03:35:54Z",
         "experimental": true
       },
       {
         "version": "26.4.1",
-        "link": "https://github.com/ellipog/calcite/releases/download/nightly-2026-12-22/calcite-linux-arm64.tar.gz",
+        "link": "https://github.com/ellipog/calcite/releases/download/nightly-2026-12-23/calcite-linux-arm64.tar.gz",
         "platform": "linux",
         "architecture": "arm64",
         "channel": "NIGHTLY",
         "isSnapshot": false,
-        "buildName": "nightly-2026-12-22",
-        "downloadSize": 49950245,
-        "sha256": "1a77deadd9079fa99e29f064d90ced47569de774478931ad2f8c1437cdb7850c",
-        "publishedAt": "2026-12-22T09:41:36Z",
+        "buildName": "nightly-2026-12-23",
+        "downloadSize": 49136379,
+        "sha256": "0bca977b779b78ea3ae5cb36812182deeb17d9098ad04c442b87b5ba7e85f14f",
+        "publishedAt": "2026-12-23T03:35:54Z",
         "experimental": true
       },
       {
