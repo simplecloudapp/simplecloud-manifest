@@ -718,7 +718,7 @@
     "downloadLinks": [
       {
         "version": "26.4.1",
-        "link": "https://fill-data.papermc.io/v1/objects/c96f71504de828fc0faa5999668722d7b9c895959880eb29661a35916200ca8f/paper-26.4.1-91.jar",
+        "link": "https://fill-data.papermc.io/v1/objects/ba670a4a7c901911a4c54a5ac234c20428db3ea5c50bacb11ca2c5d614f12d5f/paper-26.4.1-93.jar",
         "channel": "BETA",
         "javaMinimum": 25,
         "javaRecommendedFlags": [
@@ -740,10 +740,10 @@
           "-XX:SurvivorRatio=32"
         ],
         "supportStatus": "SUPPORTED",
-        "buildNumber": 91,
-        "downloadSize": 55764493,
-        "sha256": "c96f71504de828fc0faa5999668722d7b9c895959880eb29661a35916200ca8f",
-        "publishedAt": "2026-12-26T14:59:28Z"
+        "buildNumber": 93,
+        "downloadSize": 55765703,
+        "sha256": "ba670a4a7c901911a4c54a5ac234c20428db3ea5c50bacb11ca2c5d614f12d5f",
+        "publishedAt": "2026-12-27T15:04:23Z"
       },
       {
         "version": "26.4",
@@ -4401,18 +4401,6 @@
         "publishedAt": "2026-12-01T13:01:32Z"
       },
       {
-        "version": "26.4-pre-2",
-        "link": "https://versions.mcjars.app/download/fabric/26.4-pre-2/0.20.1/1.1.2.jar",
-        "isSnapshot": true,
-        "javaMinimum": 25,
-        "supportStatus": "SUPPORTED",
-        "buildUuid": "768d7a21-2c43-48b0-8785-4970f3349ad1",
-        "buildName": "0.20.1",
-        "projectVersion": "0.20.1",
-        "downloadSize": 181844,
-        "publishedAt": "2026-11-27T10:00:38Z"
-      },
-      {
         "version": "26.3",
         "link": "https://versions.mcjars.app/download/fabric/26.3/0.20.1/1.1.2.jar",
         "isSnapshot": false,
@@ -5119,18 +5107,6 @@
         "buildName": "#1",
         "downloadSize": 64186300,
         "publishedAt": "2026-12-01T13:01:32Z",
-        "experimental": true
-      },
-      {
-        "version": "26.4-pre-2",
-        "link": "https://piston-data.mojang.com/v1/objects/63feac922579f0c3e0081bf1c41613de8feb5db9/server.jar",
-        "isSnapshot": true,
-        "javaMinimum": 25,
-        "supportStatus": "SUPPORTED",
-        "buildUuid": "9d72fb67-08eb-481b-ad5d-4f43fbbe76e2",
-        "buildName": "#1",
-        "downloadSize": 64149075,
-        "publishedAt": "2026-11-27T10:00:38Z",
         "experimental": true
       },
       {
@@ -6233,9 +6209,9 @@
         "channel": "NIGHTLY",
         "isSnapshot": true,
         "buildName": "pumpkin-ARM64-macOS",
-        "downloadSize": 199044560,
-        "sha256": "d5f2a40544ba90dd09d1483f81f0b7dd2169c52743592746306a34e5eb225c9d",
-        "publishedAt": "2026-12-26T04:15:41Z",
+        "downloadSize": 199407520,
+        "sha256": "c5c2e90ce1a93f01a4a9928669e29213ada2776f65aa0a10b76554ec5ad8ab68",
+        "publishedAt": "2026-12-27T04:10:46Z",
         "experimental": true
       },
       {
@@ -6246,9 +6222,9 @@
         "channel": "NIGHTLY",
         "isSnapshot": true,
         "buildName": "pumpkin-X64-Linux",
-        "downloadSize": 244064888,
-        "sha256": "a5ef5ece70d016c401f91d0b8571d41e09f4e9905f295a6694cb97b464dd3ff1",
-        "publishedAt": "2026-12-26T04:15:49Z",
+        "downloadSize": 245193688,
+        "sha256": "1b58a1545a20091c00dd34a680bdfb46e3355118a131be2b017438146a28ab73",
+        "publishedAt": "2026-12-27T04:10:38Z",
         "experimental": true
       },
       {
@@ -6259,9 +6235,9 @@
         "channel": "NIGHTLY",
         "isSnapshot": true,
         "buildName": "pumpkin-ARM64-Linux",
-        "downloadSize": 238306328,
-        "sha256": "cfcfb0d19531e984167ab24884b370467b351947ac06a8e91074b9761973a345",
-        "publishedAt": "2026-12-26T04:15:48Z",
+        "downloadSize": 238741064,
+        "sha256": "9eaa96f7872921091589a95ac7bfe4b708071a5095d4456e94fcad2fde1185eb",
+        "publishedAt": "2026-12-27T04:10:46Z",
         "experimental": true
       },
       {
@@ -6272,9 +6248,9 @@
         "channel": "NIGHTLY",
         "isSnapshot": true,
         "buildName": "pumpkin-X64-Windows.exe",
-        "downloadSize": 180618240,
-        "sha256": "dc280d06d19e0286b8f965443eb208442e5e7f4b4ecd838f09ec107026afc619",
-        "publishedAt": "2026-12-26T04:15:40Z",
+        "downloadSize": 180893184,
+        "sha256": "c336efd7cb17c9548990b4ccd0127cb6d059c11dc55be101831d67cd57ff6b2b",
+        "publishedAt": "2026-12-27T04:10:35Z",
         "experimental": true
       },
       {
@@ -6285,9 +6261,9 @@
         "channel": "NIGHTLY",
         "isSnapshot": true,
         "buildName": "pumpkin-ARM64-Windows.exe",
-        "downloadSize": 159712768,
-        "sha256": "1839a6c8c5c526ffae132863a06ecb26eac5a9d9a48ace8d7fdedb10b310401d",
-        "publishedAt": "2026-12-26T04:15:40Z",
+        "downloadSize": 159767040,
+        "sha256": "f8323fc5c3e59c1d318eb68c967aeba4554d0d8127438674a3855e17166c236b",
+        "publishedAt": "2026-12-27T04:10:44Z",
         "experimental": true
       }
     ]
@@ -6417,19 +6393,6 @@
         "projectVersion": "0.31.0-beta.9",
         "downloadSize": 64186300,
         "publishedAt": "2026-12-01T13:01:32Z",
-        "experimental": true
-      },
-      {
-        "version": "26.4-pre-2",
-        "link": "https://piston-data.mojang.com/v1/objects/63feac922579f0c3e0081bf1c41613de8feb5db9/server.jar",
-        "isSnapshot": true,
-        "javaMinimum": 25,
-        "supportStatus": "SUPPORTED",
-        "buildUuid": "20a44b53-ddd2-4788-9df8-a3c2233c81f3",
-        "buildName": "0.31.0-beta.9",
-        "projectVersion": "0.31.0-beta.9",
-        "downloadSize": 64149075,
-        "publishedAt": "2026-11-27T10:00:38Z",
         "experimental": true
       },
       {
@@ -7229,15 +7192,15 @@
       },
       {
         "version": "1.21.1",
-        "link": "https://files.mcjars.app/neoforge/1.21.1/21.1.268/1/server.jar.zip",
+        "link": "https://files.mcjars.app/neoforge/1.21.1/21.1.269/1/server.jar.zip",
         "isSnapshot": false,
         "javaMinimum": 21,
         "supportStatus": "SUPPORTED",
-        "buildUuid": "1dca7392-8302-4c0a-a32c-893a49710f86",
-        "buildName": "21.1.268",
-        "projectVersion": "21.1.268",
-        "downloadSize": 107746749,
-        "publishedAt": "2026-11-26T02:32:39.426Z"
+        "buildUuid": "ae5eb56c-a59f-4840-a76b-33b2dd7d39b3",
+        "buildName": "21.1.269",
+        "projectVersion": "21.1.269",
+        "downloadSize": 107752023,
+        "publishedAt": "2026-12-26T23:14:24.215Z"
       },
       {
         "version": "1.21",
@@ -7792,41 +7755,41 @@
     "downloadLinks": [
       {
         "version": "26.4.1",
-        "link": "https://github.com/ellipog/calcite/releases/download/nightly-2026-12-26/calcite-macos-arm64.tar.gz",
+        "link": "https://github.com/ellipog/calcite/releases/download/nightly-2026-12-27/calcite-macos-arm64.tar.gz",
         "platform": "darwin",
         "architecture": "arm64",
         "channel": "NIGHTLY",
         "isSnapshot": false,
-        "buildName": "nightly-2026-12-26",
-        "downloadSize": 44015442,
-        "sha256": "8c4611f6e9f262ed26484ff0184fb70599619629a55908ac694c0e2de81d7a07",
-        "publishedAt": "2026-12-26T05:52:36Z",
+        "buildName": "nightly-2026-12-27",
+        "downloadSize": 44932887,
+        "sha256": "41c583bb36d678bb67d708c56e210dcc0aa0f2c0a0e1d6187bb44ace6b529ece",
+        "publishedAt": "2026-12-27T03:18:08Z",
         "experimental": true
       },
       {
         "version": "26.4.1",
-        "link": "https://github.com/ellipog/calcite/releases/download/nightly-2026-12-26/calcite-linux-x64.tar.gz",
+        "link": "https://github.com/ellipog/calcite/releases/download/nightly-2026-12-27/calcite-linux-x64.tar.gz",
         "platform": "linux",
         "architecture": "amd64",
         "channel": "NIGHTLY",
         "isSnapshot": false,
-        "buildName": "nightly-2026-12-26",
-        "downloadSize": 53126523,
-        "sha256": "b2839616a35a53f6d7d036773877f043e58e4bf1fae4c357b40b0d40cabf13ee",
-        "publishedAt": "2026-12-26T05:52:36Z",
+        "buildName": "nightly-2026-12-27",
+        "downloadSize": 52463923,
+        "sha256": "e49e488c3557cb945ad0e1a6658982a495989d5ed5fdf1b4c358838de01450fb",
+        "publishedAt": "2026-12-27T03:18:08Z",
         "experimental": true
       },
       {
         "version": "26.4.1",
-        "link": "https://github.com/ellipog/calcite/releases/download/nightly-2026-12-26/calcite-linux-arm64.tar.gz",
+        "link": "https://github.com/ellipog/calcite/releases/download/nightly-2026-12-27/calcite-linux-arm64.tar.gz",
         "platform": "linux",
         "architecture": "arm64",
         "channel": "NIGHTLY",
         "isSnapshot": false,
-        "buildName": "nightly-2026-12-26",
-        "downloadSize": 50998961,
-        "sha256": "f491ed7f9c92da10c0c13afabe168eea9394075295cdfbb2700e812760322bae",
-        "publishedAt": "2026-12-26T05:52:36Z",
+        "buildName": "nightly-2026-12-27",
+        "downloadSize": 50283116,
+        "sha256": "7b851d5d73b4fd4583840d2c35131aa3aae90ec46573a4bf5d16759745e103d5",
+        "publishedAt": "2026-12-27T03:18:08Z",
         "experimental": true
       },
       {
