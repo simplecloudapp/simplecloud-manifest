@@ -583,142 +583,142 @@
     "isPaperclip": false,
     "isBinary": true,
     "iconUrl": "https://raw.githubusercontent.com/minekube/gate/master/.web/docs/public/logo_transparent.png",
-    "latestVersion": "v0.87.1",
+    "latestVersion": "v0.88.5",
     "downloadLinks": [
       {
-        "version": "v0.87.1",
-        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.87.1/gate_0.87.1_darwin_amd64",
+        "version": "v0.88.5",
+        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.88.5/gate_0.88.5_darwin_amd64",
         "platform": "darwin",
         "architecture": "amd64",
         "channel": "STABLE",
         "isSnapshot": false,
-        "buildName": "gate_0.87.1_darwin_amd64",
-        "downloadSize": 32644400,
-        "sha256": "d933058e972f37c0ec80d5ee9d3f4c4045cf2f6988f9bc8df2eebba5963548f8",
-        "publishedAt": "2026-12-30T04:20:00Z"
+        "buildName": "gate_0.88.5_darwin_amd64",
+        "downloadSize": 33932784,
+        "sha256": "b9b97c8783a0389f9530bd8cbcbe63e9c5318b089e3db8954d4c546141008a31",
+        "publishedAt": "2027-01-01T04:20:05Z"
       },
       {
-        "version": "v0.87.1",
-        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.87.1/gate_0.87.1_darwin_arm64",
+        "version": "v0.88.5",
+        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.88.5/gate_0.88.5_darwin_arm64",
         "platform": "darwin",
         "architecture": "arm64",
         "channel": "STABLE",
         "isSnapshot": false,
-        "buildName": "gate_0.87.1_darwin_arm64",
-        "downloadSize": 30776802,
-        "sha256": "9cd0bba83b2bcf42d4853b0bd121be648925ebfb6c4bf2a5b838463b8c8d5adc",
-        "publishedAt": "2026-12-30T04:19:48Z"
+        "buildName": "gate_0.88.5_darwin_arm64",
+        "downloadSize": 32050514,
+        "sha256": "4b41829e68eeddada5afddef8430a88c159b274c4ac44ae5d8214bd99d61fe4e",
+        "publishedAt": "2027-01-01T04:20:05Z"
       },
       {
-        "version": "v0.87.1",
-        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.87.1/gate_0.87.1_linux_386",
+        "version": "v0.88.5",
+        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.88.5/gate_0.88.5_linux_386",
         "platform": "linux",
         "architecture": "386",
         "channel": "STABLE",
         "isSnapshot": false,
-        "buildName": "gate_0.87.1_linux_386",
-        "downloadSize": 29487367,
-        "sha256": "e12aa456b70f826a7e44d88ea3d0df36d9db4b66b25abe5f28f57e4e65a46728",
-        "publishedAt": "2026-12-30T04:19:48Z"
+        "buildName": "gate_0.88.5_linux_386",
+        "downloadSize": 30580999,
+        "sha256": "28402b6765500a48de9e35847b206766b11aca045116111f0766e9112c8fe0e3",
+        "publishedAt": "2027-01-01T04:20:05Z"
       },
       {
-        "version": "v0.87.1",
-        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.87.1/gate_0.87.1_linux_386_musl",
+        "version": "v0.88.5",
+        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.88.5/gate_0.88.5_linux_386_musl",
         "platform": "linux",
         "architecture": "386",
         "variant": "musl",
         "channel": "STABLE",
         "isSnapshot": false,
-        "buildName": "gate_0.87.1_linux_386_musl",
-        "downloadSize": 24858786,
-        "sha256": "470e6e0909ea51fed4bebe4bb2cf36741b4bd56668a07025aa912e0410dcb2ba",
-        "publishedAt": "2026-12-30T04:19:48Z"
+        "buildName": "gate_0.88.5_linux_386_musl",
+        "downloadSize": 25063586,
+        "sha256": "b18bd296ca968d4ba246efe3c48c8ca7dda262c2cbefe9fee1f7b1273101dde6",
+        "publishedAt": "2027-01-01T04:20:16Z"
       },
       {
-        "version": "v0.87.1",
-        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.87.1/gate_0.87.1_linux_amd64",
+        "version": "v0.88.5",
+        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.88.5/gate_0.88.5_linux_amd64",
         "platform": "linux",
         "architecture": "amd64",
         "channel": "STABLE",
         "isSnapshot": false,
-        "buildName": "gate_0.87.1_linux_amd64",
-        "downloadSize": 31781129,
-        "sha256": "5c3ea59e47a704bec4843e1b6e30f2253e82b510272249577742d8637854f6f5",
-        "publishedAt": "2026-12-30T04:20:00Z"
+        "buildName": "gate_0.88.5_linux_amd64",
+        "downloadSize": 33018121,
+        "sha256": "b4bb27c678522cb11f1a7ec789a491fe6da6a1eaa1c184b39b14fe46b297bcfa",
+        "publishedAt": "2027-01-01T04:20:17Z"
       },
       {
-        "version": "v0.87.1",
-        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.87.1/gate_0.87.1_linux_amd64_musl",
+        "version": "v0.88.5",
+        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.88.5/gate_0.88.5_linux_amd64_musl",
         "platform": "linux",
         "architecture": "amd64",
         "variant": "musl",
         "channel": "STABLE",
         "isSnapshot": false,
-        "buildName": "gate_0.87.1_linux_amd64_musl",
-        "downloadSize": 26644642,
-        "sha256": "1a0d792bf0de4a07a1e4536ca9788cc5dcb220b78fcf6a13b31db4bc904f890e",
-        "publishedAt": "2026-12-30T04:19:50Z"
+        "buildName": "gate_0.88.5_linux_amd64_musl",
+        "downloadSize": 26869922,
+        "sha256": "1fb741b3bdb218843909153997ffc376586583e15d5f4598425c1f21d1e69284",
+        "publishedAt": "2027-01-01T04:20:06Z"
       },
       {
-        "version": "v0.87.1",
-        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.87.1/gate_0.87.1_linux_arm64",
+        "version": "v0.88.5",
+        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.88.5/gate_0.88.5_linux_arm64",
         "platform": "linux",
         "architecture": "arm64",
         "channel": "STABLE",
         "isSnapshot": false,
-        "buildName": "gate_0.87.1_linux_arm64",
-        "downloadSize": 29688073,
-        "sha256": "40d161e43b5bde2bd63cc1e9f5708bfc914ae43a10b0ce7c17788fe4fd3c41db",
-        "publishedAt": "2026-12-30T04:19:50Z"
+        "buildName": "gate_0.88.5_linux_arm64",
+        "downloadSize": 30933257,
+        "sha256": "1bb871005e1a173333645c22f03b5b7d306baebbd6898caaf3ba07111b4b08aa",
+        "publishedAt": "2027-01-01T04:20:07Z"
       },
       {
-        "version": "v0.87.1",
-        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.87.1/gate_0.87.1_linux_arm64_musl",
+        "version": "v0.88.5",
+        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.88.5/gate_0.88.5_linux_arm64_musl",
         "platform": "linux",
         "architecture": "arm64",
         "variant": "musl",
         "channel": "STABLE",
         "isSnapshot": false,
-        "buildName": "gate_0.87.1_linux_arm64_musl",
-        "downloadSize": 24903842,
-        "sha256": "bdd24463efa421941b8fc8b1b06e7ff82ff39e4dce7bd0f036651fbcae5c6fde",
-        "publishedAt": "2026-12-30T04:19:50Z"
+        "buildName": "gate_0.88.5_linux_arm64_musl",
+        "downloadSize": 25100450,
+        "sha256": "c9373d263095061e038267789af77c1b7e0988672fc25ea61b4f9d7a204db773",
+        "publishedAt": "2027-01-01T04:20:07Z"
       },
       {
-        "version": "v0.87.1",
-        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.87.1/gate_0.87.1_windows_386.exe",
+        "version": "v0.88.5",
+        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.88.5/gate_0.88.5_windows_386.exe",
         "platform": "windows",
         "architecture": "386",
         "channel": "STABLE",
         "isSnapshot": false,
-        "buildName": "gate_0.87.1_windows_386.exe",
-        "downloadSize": 30124032,
-        "sha256": "a3b58f11d1e7355fcda470afedcec2c0c407a67f3f2ab52657e6d476a064f891",
-        "publishedAt": "2026-12-30T04:20:05Z"
+        "buildName": "gate_0.88.5_windows_386.exe",
+        "downloadSize": 31240192,
+        "sha256": "b2d4649835a623e43a0ce52ea36d6c8fe37250165beccfea323ad60ab38bc839",
+        "publishedAt": "2027-01-01T04:20:09Z"
       },
       {
-        "version": "v0.87.1",
-        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.87.1/gate_0.87.1_windows_amd64.exe",
+        "version": "v0.88.5",
+        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.88.5/gate_0.88.5_windows_amd64.exe",
         "platform": "windows",
         "architecture": "amd64",
         "channel": "STABLE",
         "isSnapshot": false,
-        "buildName": "gate_0.87.1_windows_amd64.exe",
-        "downloadSize": 32532992,
-        "sha256": "1607fe6944ae0193338419a7a2b4adfc7e64cfbf121de757f3f72a25b0c21ab4",
-        "publishedAt": "2026-12-30T04:19:52Z"
+        "buildName": "gate_0.88.5_windows_amd64.exe",
+        "downloadSize": 33805824,
+        "sha256": "9cbb0d97a53fb4bc4bddf08c186bd7d03f1b4446897626a5fa7adacf30725e08",
+        "publishedAt": "2027-01-01T04:20:09Z"
       },
       {
-        "version": "v0.87.1",
-        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.87.1/gate_0.87.1_windows_arm64.exe",
+        "version": "v0.88.5",
+        "link": "https://github.com/simplecloudapp/simplecloud-gate/releases/download/v0.88.5/gate_0.88.5_windows_arm64.exe",
         "platform": "windows",
         "architecture": "arm64",
         "channel": "STABLE",
         "isSnapshot": false,
-        "buildName": "gate_0.87.1_windows_arm64.exe",
-        "downloadSize": 29996544,
-        "sha256": "6600209b4d42d8530d7191598b9534ae0833f20852f13449f8c1e45b17159174",
-        "publishedAt": "2026-12-30T04:19:52Z"
+        "buildName": "gate_0.88.5_windows_arm64.exe",
+        "downloadSize": 31200768,
+        "sha256": "73ad2c00ab28982d03d2640c3d35b72c817c9476a41fe68a002e1e8ca5c030af",
+        "publishedAt": "2027-01-01T04:20:24Z"
       }
     ]
   },
@@ -733,7 +733,7 @@
     "downloadLinks": [
       {
         "version": "26.4.1",
-        "link": "https://fill-data.papermc.io/v1/objects/63ed116cc87ad2741044ee235b12f1bbcceddbf5699dfbfda6b528e2acf64010/paper-26.4.1-94.jar",
+        "link": "https://fill-data.papermc.io/v1/objects/38225082f7085ce6c45e684baf1713f52663cbd1baa0c44a2c9497f1bb6e6944/paper-26.4.1-103.jar",
         "channel": "BETA",
         "javaMinimum": 25,
         "javaRecommendedFlags": [
@@ -755,10 +755,10 @@
           "-XX:SurvivorRatio=32"
         ],
         "supportStatus": "SUPPORTED",
-        "buildNumber": 94,
-        "downloadSize": 55765464,
-        "sha256": "63ed116cc87ad2741044ee235b12f1bbcceddbf5699dfbfda6b528e2acf64010",
-        "publishedAt": "2026-12-29T08:55:31Z"
+        "buildNumber": 103,
+        "downloadSize": 55767109,
+        "sha256": "38225082f7085ce6c45e684baf1713f52663cbd1baa0c44a2c9497f1bb6e6944",
+        "publishedAt": "2027-01-01T17:19:58Z"
       },
       {
         "version": "26.4",
@@ -852,7 +852,7 @@
       },
       {
         "version": "26.3",
-        "link": "https://fill-data.papermc.io/v1/objects/4f241ca112ac83c862ef6ccb06fa9b6f89a2e65a3ca20d0d3e0ab90815683a80/paper-26.3-278.jar",
+        "link": "https://fill-data.papermc.io/v1/objects/4742877938f3d1d2b336852d002b00aa1438f6ff4ee074ac9d567accc9e9ab28/paper-26.3-279.jar",
         "channel": "STABLE",
         "javaMinimum": 25,
         "javaRecommendedFlags": [
@@ -874,10 +874,10 @@
           "-XX:SurvivorRatio=32"
         ],
         "supportStatus": "SUPPORTED",
-        "buildNumber": 278,
-        "downloadSize": 55330203,
-        "sha256": "4f241ca112ac83c862ef6ccb06fa9b6f89a2e65a3ca20d0d3e0ab90815683a80",
-        "publishedAt": "2026-12-23T17:38:36Z"
+        "buildNumber": 279,
+        "downloadSize": 55330660,
+        "sha256": "4742877938f3d1d2b336852d002b00aa1438f6ff4ee074ac9d567accc9e9ab28",
+        "publishedAt": "2027-01-01T15:23:33Z"
       },
       {
         "version": "26.3-rc-3",
@@ -2971,14 +2971,14 @@
     "downloadLinks": [
       {
         "version": "26.3",
-        "link": "https://files.mcjars.app/leaf/26.3/51/server.jar",
+        "link": "https://files.mcjars.app/leaf/26.3/52/server.jar",
         "isSnapshot": false,
         "javaMinimum": 25,
         "supportStatus": "SUPPORTED",
-        "buildUuid": "e0b4685f-d3aa-4a38-92cf-53730cfe6706",
-        "buildName": "#51",
-        "downloadSize": 27172159,
-        "publishedAt": "2026-12-28T23:23:18.311Z",
+        "buildUuid": "9abbfe4d-44a8-4650-be57-e30c4d269d43",
+        "buildName": "#52",
+        "downloadSize": 27172984,
+        "publishedAt": "2027-01-01T07:06:51.507Z",
         "experimental": true
       },
       {
@@ -3808,8 +3808,37 @@
     "isPaperclip": true,
     "isBinary": false,
     "iconUrl": "https://raw.githubusercontent.com/simplecloudapp/simplecloud-manifest/refs/heads/main/assets/software/folia.svg",
-    "latestVersion": "26.3",
+    "latestVersion": "26.4.1",
     "downloadLinks": [
+      {
+        "version": "26.4.1",
+        "link": "https://fill-data.papermc.io/v1/objects/fbb54e2867abfd42d54d18b4ec2d83d3805ed61ab39298e3d9d8f143f3599719/folia-26.4.1-2.jar",
+        "channel": "ALPHA",
+        "javaMinimum": 25,
+        "javaRecommendedFlags": [
+          "-XX:+UseCompactObjectHeaders",
+          "-XX:+AlwaysPreTouch",
+          "-XX:+DisableExplicitGC",
+          "-XX:+PerfDisableSharedMem",
+          "-XX:+UnlockExperimentalVMOptions",
+          "-XX:+UseG1GC",
+          "-XX:G1HeapRegionSize=8M",
+          "-XX:G1MaxNewSizePercent=40",
+          "-XX:G1MixedGCCountTarget=4",
+          "-XX:G1MixedGCLiveThresholdPercent=90",
+          "-XX:G1NewSizePercent=30",
+          "-XX:G1RSetUpdatingPauseTimePercent=5",
+          "-XX:G1ReservePercent=20",
+          "-XX:InitiatingHeapOccupancyPercent=15",
+          "-XX:MaxTenuringThreshold=1",
+          "-XX:SurvivorRatio=32"
+        ],
+        "supportStatus": "SUPPORTED",
+        "buildNumber": 2,
+        "downloadSize": 56045354,
+        "sha256": "fbb54e2867abfd42d54d18b4ec2d83d3805ed61ab39298e3d9d8f143f3599719",
+        "publishedAt": "2027-01-01T20:50:08Z"
+      },
       {
         "version": "26.3",
         "link": "https://fill-data.papermc.io/v1/objects/c6c4db65d72cad13f3c6b3ebb994298c787db4b71e849ce44153876b349a086e/folia-26.3-31.jar",
@@ -4402,18 +4431,6 @@
         "projectVersion": "0.20.1",
         "downloadSize": 181843,
         "publishedAt": "2026-12-03T12:29:10Z"
-      },
-      {
-        "version": "26.4-pre-3",
-        "link": "https://versions.mcjars.app/download/fabric/26.4-pre-3/0.20.1/1.1.2.jar",
-        "isSnapshot": true,
-        "javaMinimum": 25,
-        "supportStatus": "SUPPORTED",
-        "buildUuid": "36733192-e86e-4076-a5b7-7f2512625ce9",
-        "buildName": "0.20.1",
-        "projectVersion": "0.20.1",
-        "downloadSize": 181844,
-        "publishedAt": "2026-12-01T13:01:32Z"
       },
       {
         "version": "26.3",
@@ -5110,18 +5127,6 @@
         "buildName": "#1",
         "downloadSize": 64186483,
         "publishedAt": "2026-12-03T12:29:10Z",
-        "experimental": true
-      },
-      {
-        "version": "26.4-pre-3",
-        "link": "https://piston-data.mojang.com/v1/objects/c19f7697bf750d90313bac9abf9cfd3a7f2bf4b1/server.jar",
-        "isSnapshot": true,
-        "javaMinimum": 25,
-        "supportStatus": "SUPPORTED",
-        "buildUuid": "915dc836-2594-4b19-b662-27b73e16ef05",
-        "buildName": "#1",
-        "downloadSize": 64186300,
-        "publishedAt": "2026-12-01T13:01:32Z",
         "experimental": true
       },
       {
@@ -6301,9 +6306,9 @@
         "channel": "NIGHTLY",
         "isSnapshot": true,
         "buildName": "pumpkin-ARM64-macOS",
-        "downloadSize": 219508544,
-        "sha256": "b1b4169387b3911600123b85eb618bd0f26df9dfdbbf0d5c8dd32c49f0816a14",
-        "publishedAt": "2026-12-30T04:17:42Z",
+        "downloadSize": 221687328,
+        "sha256": "b646369c88f37957e332c9c1f17f46f77f8148b6a8963f10c8df43f76f287af7",
+        "publishedAt": "2026-12-31T04:06:35Z",
         "experimental": true
       },
       {
@@ -6314,9 +6319,9 @@
         "channel": "NIGHTLY",
         "isSnapshot": true,
         "buildName": "pumpkin-X64-Linux",
-        "downloadSize": 269232960,
-        "sha256": "7c026b7e9a6ef33198e440d6b479cab9c309b8d4a7d933ea51654f18df542a2d",
-        "publishedAt": "2026-12-30T04:16:46Z",
+        "downloadSize": 270280928,
+        "sha256": "2b33bb634a75e9984428d0e6772d2b0380e7956dd4a933c6dfcc741f860430fd",
+        "publishedAt": "2026-12-31T04:07:23Z",
         "experimental": true
       },
       {
@@ -6327,9 +6332,9 @@
         "channel": "NIGHTLY",
         "isSnapshot": true,
         "buildName": "pumpkin-ARM64-Linux",
-        "downloadSize": 260788200,
-        "sha256": "40694a72ac58a4b8938d6ac93ddc91eb5dc77181640dfd0f502de31e3c3b98e0",
-        "publishedAt": "2026-12-30T04:16:33Z",
+        "downloadSize": 262741040,
+        "sha256": "2f0beb083fc24fdc9e59c96916455a17e469286b43ad9beff16dc50b8c437420",
+        "publishedAt": "2026-12-31T04:06:37Z",
         "experimental": true
       },
       {
@@ -6340,9 +6345,9 @@
         "channel": "NIGHTLY",
         "isSnapshot": true,
         "buildName": "pumpkin-X64-Windows.exe",
-        "downloadSize": 204804096,
-        "sha256": "9735d305ec5e9f4eb7782c124ef156cc644ceb5068e90b388bf87ecd91053f81",
-        "publishedAt": "2026-12-30T04:16:40Z",
+        "downloadSize": 205972480,
+        "sha256": "e0cd31a483653f4c6d1b13ab0a7497ca15615ddf1f13ff3dd0f4744eba3a541a",
+        "publishedAt": "2026-12-31T04:06:23Z",
         "experimental": true
       },
       {
@@ -6353,9 +6358,9 @@
         "channel": "NIGHTLY",
         "isSnapshot": true,
         "buildName": "pumpkin-ARM64-Windows.exe",
-        "downloadSize": 178659328,
-        "sha256": "d7564c02e1dfa519d579c2724a304c07462a95dc44f12821ef2b36572e029966",
-        "publishedAt": "2026-12-30T04:17:22Z",
+        "downloadSize": 180022784,
+        "sha256": "bba6c2b35752962e570b340cff5b1d825e1040de4fcb65377f5a8334d4d464bf",
+        "publishedAt": "2026-12-31T04:06:43Z",
         "experimental": true
       }
     ]
@@ -6472,19 +6477,6 @@
         "projectVersion": "0.31.0-beta.9",
         "downloadSize": 64186483,
         "publishedAt": "2026-12-03T12:29:10Z",
-        "experimental": true
-      },
-      {
-        "version": "26.4-pre-3",
-        "link": "https://piston-data.mojang.com/v1/objects/c19f7697bf750d90313bac9abf9cfd3a7f2bf4b1/server.jar",
-        "isSnapshot": true,
-        "javaMinimum": 25,
-        "supportStatus": "SUPPORTED",
-        "buildUuid": "9ed58f4c-4791-499c-9a8b-9a30f20af54b",
-        "buildName": "0.31.0-beta.9",
-        "projectVersion": "0.31.0-beta.9",
-        "downloadSize": 64186300,
-        "publishedAt": "2026-12-01T13:01:32Z",
         "experimental": true
       },
       {
@@ -7072,15 +7064,15 @@
     "downloadLinks": [
       {
         "version": "26.4.1",
-        "link": "https://files.mcjars.app/neoforge/26.4.1/26.4.1.9-beta/1/server.jar.zip",
+        "link": "https://files.mcjars.app/neoforge/26.4.1/26.4.1.12-beta/1/server.jar.zip",
         "isSnapshot": false,
         "javaMinimum": 25,
         "supportStatus": "SUPPORTED",
-        "buildUuid": "daa07cd9-de46-46d4-be0e-dbde29c4ad45",
-        "buildName": "26.4.1.9-beta",
-        "projectVersion": "26.4.1.9-beta",
-        "downloadSize": 74550218,
-        "publishedAt": "2026-12-31T15:13:24.2Z",
+        "buildUuid": "7f92f346-5b20-4be0-8c01-2fed864a7e8a",
+        "buildName": "26.4.1.12-beta",
+        "projectVersion": "26.4.1.12-beta",
+        "downloadSize": 74546650,
+        "publishedAt": "2027-01-01T20:00:33.356Z",
         "experimental": true
       },
       {
@@ -7098,39 +7090,39 @@
       },
       {
         "version": "26.3",
-        "link": "https://files.mcjars.app/neoforge/26.3/26.3.0.119/1/server.jar.zip",
+        "link": "https://files.mcjars.app/neoforge/26.3/26.3.0.122/1/server.jar.zip",
         "isSnapshot": false,
         "javaMinimum": 25,
         "supportStatus": "SUPPORTED",
-        "buildUuid": "2374cdc5-dd81-4b30-bc43-7fe6a6939691",
-        "buildName": "26.3.0.119",
-        "projectVersion": "26.3.0.119",
-        "downloadSize": 73538970,
-        "publishedAt": "2026-12-02T03:12:57.096Z"
+        "buildUuid": "834a1e09-9b4d-4e12-9a3a-2d6101a14384",
+        "buildName": "26.3.0.122",
+        "projectVersion": "26.3.0.122",
+        "downloadSize": 73538951,
+        "publishedAt": "2027-01-01T15:36:33.243Z"
       },
       {
         "version": "26.2",
-        "link": "https://files.mcjars.app/neoforge/26.2/26.2.0.95/1/server.jar.zip",
+        "link": "https://files.mcjars.app/neoforge/26.2/26.2.0.96/1/server.jar.zip",
         "isSnapshot": false,
         "javaMinimum": 25,
         "supportStatus": "SUPPORTED",
-        "buildUuid": "5deb8814-4472-4da2-a06e-6b2766eb23ab",
-        "buildName": "26.2.0.95",
-        "projectVersion": "26.2.0.95",
-        "downloadSize": 71213137,
-        "publishedAt": "2026-11-17T03:31:54.325Z"
+        "buildUuid": "62d408e0-4003-41a1-a9f0-f32576527beb",
+        "buildName": "26.2.0.96",
+        "projectVersion": "26.2.0.96",
+        "downloadSize": 71213130,
+        "publishedAt": "2027-01-01T13:28:14.246Z"
       },
       {
         "version": "26.1.2",
-        "link": "https://files.mcjars.app/neoforge/26.1.2/26.1.2.130/1/server.jar.zip",
+        "link": "https://files.mcjars.app/neoforge/26.1.2/26.1.2.132/1/server.jar.zip",
         "isSnapshot": false,
         "javaMinimum": 25,
         "supportStatus": "SUPPORTED",
-        "buildUuid": "4459f730-a1f8-4fd4-bc15-9def7fef98f9",
-        "buildName": "26.1.2.130",
-        "projectVersion": "26.1.2.130",
-        "downloadSize": 72436033,
-        "publishedAt": "2026-11-24T07:38:40.329Z"
+        "buildUuid": "88b99584-9998-47b6-9fe5-d8c17caa4c06",
+        "buildName": "26.1.2.132",
+        "projectVersion": "26.1.2.132",
+        "downloadSize": 72436022,
+        "publishedAt": "2027-01-01T14:55:28.671Z"
       },
       {
         "version": "26.1.1",
@@ -7847,41 +7839,41 @@
     "downloadLinks": [
       {
         "version": "26.4.1",
-        "link": "https://github.com/ellipog/calcite/releases/download/nightly-2026-12-31/calcite-macos-arm64.tar.gz",
+        "link": "https://github.com/ellipog/calcite/releases/download/nightly-2027-01-01/calcite-macos-arm64.tar.gz",
         "platform": "darwin",
         "architecture": "arm64",
         "channel": "NIGHTLY",
         "isSnapshot": false,
-        "buildName": "nightly-2026-12-31",
-        "downloadSize": 53980481,
-        "sha256": "a179ab6ff066dd792d17800b3988383caf578b43552ec905c9f6b99a03cadf5e",
-        "publishedAt": "2026-12-31T04:13:53Z",
+        "buildName": "nightly-2027-01-01",
+        "downloadSize": 54943758,
+        "sha256": "782c196ab451f43f23ed0076eb181dbb6c3e0b3cbf459c89ef6fa2ca70f479d8",
+        "publishedAt": "2027-01-01T03:53:13Z",
         "experimental": true
       },
       {
         "version": "26.4.1",
-        "link": "https://github.com/ellipog/calcite/releases/download/nightly-2026-12-31/calcite-linux-x64.tar.gz",
+        "link": "https://github.com/ellipog/calcite/releases/download/nightly-2027-01-01/calcite-linux-x64.tar.gz",
         "platform": "linux",
         "architecture": "amd64",
         "channel": "NIGHTLY",
         "isSnapshot": false,
-        "buildName": "nightly-2026-12-31",
-        "downloadSize": 61218513,
-        "sha256": "1155a6ea6764ab74c68074d51cf24e46a185b9ff62e93547acdcb1c40828b2c7",
-        "publishedAt": "2026-12-31T04:13:53Z",
+        "buildName": "nightly-2027-01-01",
+        "downloadSize": 61828856,
+        "sha256": "944bc200479ee264e938e8d98f3e3fb9bddc330d74e5381fae59db9d11670f5c",
+        "publishedAt": "2027-01-01T03:53:13Z",
         "experimental": true
       },
       {
         "version": "26.4.1",
-        "link": "https://github.com/ellipog/calcite/releases/download/nightly-2026-12-31/calcite-linux-arm64.tar.gz",
+        "link": "https://github.com/ellipog/calcite/releases/download/nightly-2027-01-01/calcite-linux-arm64.tar.gz",
         "platform": "linux",
         "architecture": "arm64",
         "channel": "NIGHTLY",
         "isSnapshot": false,
-        "buildName": "nightly-2026-12-31",
-        "downloadSize": 58452079,
-        "sha256": "624fc7687f95d3798be611d5fe27f0cdc120b3eb20af50ca60f2ef5de918ec52",
-        "publishedAt": "2026-12-31T04:13:53Z",
+        "buildName": "nightly-2027-01-01",
+        "downloadSize": 59020883,
+        "sha256": "acf1aaf0b085e7d0a49cf88b1913202b49483ceeb925d0c26f745f0e4f7e303f",
+        "publishedAt": "2027-01-01T03:53:13Z",
         "experimental": true
       },
       {
